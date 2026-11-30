@@ -41,9 +41,9 @@ curl -s -X POST https://shipcheck.feedmycode.com/api/scan \
 
 ## Built With & Related Open-Source Tools
 
-ShipCheck runs on /mo Cloudflare Workers + Hono + D1 with PayPal Business Orders API v2.
+ShipCheck runs on $0/mo Cloudflare Workers + Hono + D1 with PayPal Business Orders API v2.
 
-- [edgepay-cloudflare-paypal](https://github.com/buiphucminhtam/edgepay-cloudflare-paypal): Free open-source PayPal-safe CSP helper and server-side v2 capture validation checklist for Cloudflare Workers, plus the  [EdgePay Starter Kit](https://edgepay.feedmycode.com) boilerplate extracted from this production stack.
+- [edgepay-cloudflare-paypal](https://github.com/buiphucminhtam/edgepay-cloudflare-paypal): Free open-source PayPal-safe CSP helper and server-side v2 capture validation checklist for Cloudflare Workers, plus the $19 [EdgePay Starter Kit](https://edgepay.feedmycode.com) boilerplate extracted from this production stack.
 
 ## License
 
